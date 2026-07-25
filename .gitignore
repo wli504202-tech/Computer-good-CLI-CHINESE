@@ -1,0 +1,53 @@
+# ──────────────────────────────────────
+#  Python
+# ──────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+.eggs/
+
+# ──────────────────────────────────────
+#  Virtual Environments
+# ──────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ──────────────────────────────────────
+#  IDE / Editor
+# ──────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ──────────────────────────────────────
+#  OS Generated
+# ──────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# ──────────────────────────────────────
+#  Project-specific
+# ──────────────────────────────────────
+*.zip
+*.log
+*.tmp
+*.bak
